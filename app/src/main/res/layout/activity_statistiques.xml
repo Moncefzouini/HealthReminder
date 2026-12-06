@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding"
+        android:focusableInTouchMode="true">
+
+        <Button
+            android:id="@+id/ui_back"
+            style="@style/Health.TextButton"
+            android:text="@string/back"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            style="@style/Health.Title"
+            android:text="@string/ui_statistics" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/ui_statistics_intro"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/ui_period"
+            android:labelFor="@id/stats_period"
+            android:layout_marginTop="16dp" />
+
+        <Spinner
+            android:id="@+id/stats_period"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:spinnerMode="dropdown" />
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/ui_metric"
+            android:labelFor="@id/stats_kind"
+            android:layout_marginTop="16dp" />
+
+        <Spinner
+            android:id="@+id/stats_kind"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:spinnerMode="dropdown" />
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                android:id="@+id/stats_chart_title"
+                style="@style/Health.Label" />
+
+            <com.example.healthreminder.ui.statistics.ProgressChartView
+                android:id="@+id/stats_chart"
+                android:layout_width="match_parent"
+                android:layout_height="230dp"
+                android:layout_marginTop="16dp"
+                android:contentDescription="@string/ui_chart_description" />
+
+            <TextView
+                android:id="@+id/stats_chart_summary"
+                style="@style/Health.Body"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_avg_water" />
+
+            <TextView
+                android:id="@+id/stats_water"
+                style="@style/Health.Title"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_avg_sleep" />
+
+            <TextView
+                android:id="@+id/stats_sleep"
+                style="@style/Health.Title"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_total_activity" />
+
+            <TextView
+                android:id="@+id/stats_activity"
+                style="@style/Health.Title"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_habit_rate" />
+
+            <TextView
+                android:id="@+id/stats_habits"
+                style="@style/Health.Title"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/ui_statistics_habits"
+            android:textSize="13sp"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

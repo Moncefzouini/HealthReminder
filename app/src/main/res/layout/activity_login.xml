@@ -1,0 +1,167 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/login_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/health_background"
+    android:fillViewport="true"
+    android:clipToPadding="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding"
+        android:focusableInTouchMode="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <ImageView
+                android:layout_width="48dp"
+                android:layout_height="48dp"
+                android:src="@drawable/ic_health"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="12dp"
+                android:text="@string/app_name"
+                android:textColor="@color/health_green_dark"
+                android:textSize="22sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Health.Body"
+            android:layout_marginTop="12dp"
+            android:text="@string/brand_tagline"
+            android:textSize="@dimen/text_small" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:text="@string/welcome"
+            android:textColor="@color/health_text"
+            android:textSize="@dimen/text_title"
+            android:textStyle="bold"
+            android:accessibilityHeading="true" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:layout_marginTop="@dimen/space_small"
+            android:text="@string/intro"
+            android:lineSpacingExtra="3dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_large"
+            android:background="@drawable/bg_card"
+            android:orientation="vertical"
+            android:padding="@dimen/card_padding">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/login_title"
+                android:textColor="@color/health_text"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:accessibilityHeading="true" />
+
+            <TextView
+                style="@style/Health.Body"
+                android:layout_marginTop="6dp"
+                android:text="@string/login_subtitle"
+                android:textSize="@dimen/text_small" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:layout_marginTop="@dimen/space_large"
+                android:text="@string/email_label"
+                android:labelFor="@id/email_input" />
+
+            <EditText
+                android:id="@+id/email_input"
+                style="@style/Health.Input"
+                android:hint="@string/email_hint"
+                android:inputType="textEmailAddress"
+                android:imeOptions="actionNext"
+                android:nextFocusForward="@id/password_input"
+                android:importantForAutofill="no" />
+
+            <TextView
+                android:id="@+id/email_error"
+                style="@style/Health.Error" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:layout_marginTop="@dimen/space_medium"
+                android:text="@string/password_label"
+                android:labelFor="@id/password_input" />
+
+            <EditText
+                android:id="@+id/password_input"
+                style="@style/Health.Input"
+                android:hint="@string/password_hint"
+                android:inputType="textPassword"
+                android:imeOptions="actionDone"
+                android:importantForAutofill="no"
+                android:saveEnabled="false" />
+
+            <TextView
+                android:id="@+id/password_error"
+                style="@style/Health.Error" />
+
+            <CheckBox
+                android:id="@+id/show_password"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:layout_marginTop="4dp"
+                android:text="@string/show_password"
+                android:textColor="@color/health_secondary"
+                android:textSize="@dimen/text_small"
+                android:buttonTint="@color/health_green" />
+
+            <Button
+                android:id="@+id/login_button"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="@dimen/touch_height"
+                android:layout_marginTop="12dp"
+                android:padding="14dp"
+                android:background="@drawable/bg_button"
+                android:backgroundTint="@null"
+                android:text="@string/login_button"
+                android:textAllCaps="false"
+                android:textSize="@dimen/text_body"
+                android:textColor="@color/health_surface"
+                android:textStyle="bold" />
+
+            <TextView
+                style="@style/Health.Body"
+                android:layout_marginTop="20dp"
+                android:gravity="center"
+                android:text="@string/no_account"
+                android:textSize="@dimen/text_small" />
+
+            <Button
+                android:id="@+id/register_button"
+                style="?android:attr/borderlessButtonStyle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="48dp"
+                android:text="@string/register_button"
+                android:textAllCaps="false"
+                android:textColor="@color/health_green"
+                android:textSize="@dimen/text_body"
+                android:textStyle="bold" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

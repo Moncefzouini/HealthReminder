@@ -1,0 +1,220 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/screen_padding"
+        android:orientation="vertical"
+        android:focusableInTouchMode="true">
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/app_name" />
+
+        <TextView
+            android:id="@+id/greeting"
+            style="@style/Health.Title"
+            android:layout_marginTop="16dp" />
+
+        <TextView
+            android:id="@+id/today_date"
+            style="@style/Health.Body"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/dashboard_title"
+            android:layout_marginTop="6dp" />
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_explore" />
+
+            <Button
+                android:id="@+id/nav_medications"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_medications"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/nav_reminders"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_reminders"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/nav_history"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_history"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/nav_statistics"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_statistics"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/nav_profile"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_profile"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/today_overview"
+            android:layout_marginTop="24dp" />
+
+        <LinearLayout
+            android:id="@+id/water_card"
+            style="@style/Health.Card"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/open_water">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/water_title" />
+
+            <TextView
+                style="@style/Health.Title"
+                android:text="@string/water_value"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp"
+                android:id="@+id/home_water_value" />
+
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:layout_marginTop="14dp"
+                android:progress="62"
+                android:progressTint="@color/health_green"
+                android:progressBackgroundTint="@color/health_soft_green"
+                android:importantForAccessibility="no"
+                android:id="@+id/home_water_progress" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/sleep_card"
+            style="@style/Health.Card"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/open_sleep">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/sleep_title" />
+
+            <TextView
+                style="@style/Health.Title"
+                android:text="@string/sleep_value"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp"
+                android:id="@+id/home_sleep_value" />
+
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:layout_marginTop="14dp"
+                android:progress="87"
+                android:progressTint="@color/health_green"
+                android:progressBackgroundTint="@color/health_soft_green"
+                android:importantForAccessibility="no"
+                android:id="@+id/home_sleep_progress" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/physical_card"
+            style="@style/Health.Card"
+            android:clickable="true"
+            android:focusable="true"
+            android:foreground="?android:attr/selectableItemBackground"
+            android:contentDescription="@string/open_activity">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/activity_title" />
+
+            <TextView
+                style="@style/Health.Title"
+                android:text="@string/activity_value"
+                android:textSize="22sp"
+                android:layout_marginTop="8dp"
+                android:id="@+id/home_activity_value" />
+
+            <ProgressBar
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:layout_marginTop="14dp"
+                android:progress="67"
+                android:progressTint="@color/health_green"
+                android:progressBackgroundTint="@color/health_soft_green"
+                android:importantForAccessibility="no"
+                android:id="@+id/home_activity_progress" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Health.Title"
+            android:text="@string/habits_today"
+            android:textSize="22sp"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/habit_summary"
+            style="@style/Health.Body"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            android:id="@+id/dashboard_habits"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <Button
+            android:id="@+id/manage_button"
+            style="@style/Health.PrimaryButton"
+            android:text="@string/manage_habits"
+            android:layout_marginTop="16dp" />
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/upcoming_reminders" />
+
+            <TextView
+                style="@style/Health.Body"
+                android:text="@string/reminder_water"
+                android:layout_marginTop="12dp"
+                android:id="@+id/home_reminder_one" />
+
+            <TextView
+                style="@style/Health.Body"
+                android:text="@string/reminder_walk"
+                android:layout_marginTop="12dp"
+                android:id="@+id/home_reminder_two" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/logout_button"
+            style="@style/Health.TextButton"
+            android:text="@string/logout"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

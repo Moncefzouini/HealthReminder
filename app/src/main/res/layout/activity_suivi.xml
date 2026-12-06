@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding"
+        android:focusableInTouchMode="true">
+
+        <Button
+            android:id="@+id/ui_back"
+            style="@style/Health.TextButton"
+            android:text="@string/back"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            style="@style/Health.Title"
+            android:text="@string/ui_tracking" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/ui_tracking_intro"
+            android:layout_marginTop="8dp" />
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/ui_metric"
+            android:labelFor="@id/tracking_kind"
+            android:layout_marginTop="16dp" />
+
+        <Spinner
+            android:id="@+id/tracking_kind"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:spinnerMode="dropdown" />
+
+        <Button
+            android:id="@+id/tracking_date"
+            style="@style/Health.TextButton"
+            android:text="@string/ui_choose_date"
+            android:layout_marginTop="12dp" />
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_daily_progress" />
+
+            <TextView
+                android:id="@+id/tracking_total"
+                style="@style/Health.Title"
+                android:layout_marginTop="12dp" />
+
+            <ProgressBar
+                android:id="@+id/tracking_progress"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:layout_marginTop="16dp"
+                android:progressTint="@color/health_green"
+                android:importantForAccessibility="no" />
+
+            <TextView
+                android:id="@+id/tracking_goal"
+                style="@style/Health.Body"
+                android:layout_marginTop="8dp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/quick_add"
+            style="@style/Health.TextButton"
+            android:text="@string/ui_quick_water"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/add_measure"
+            style="@style/Health.PrimaryButton"
+            android:text="@string/ui_add_measure"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/ui_entries"
+            android:layout_marginTop="24dp" />
+
+        <LinearLayout
+            android:id="@+id/tracking_entries"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <TextView
+            android:id="@+id/tracking_empty"
+            style="@style/Health.Body"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

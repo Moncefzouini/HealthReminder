@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="ui_tracking">Mon suivi</string>
+
+    <string name="ui_tracking_intro">Chaque petit progrès compte.</string>
+
+    <string name="ui_medications">Mes médicaments</string>
+
+    <string name="ui_medications_intro">Retrouvez vos horaires et cochez vos prises.</string>
+
+    <string name="ui_reminders">Mes rappels</string>
+
+    <string name="ui_reminders_intro">Organisez vos moments de bien-être.</string>
+
+    <string name="ui_history">Calendrier et historique</string>
+
+    <string name="ui_history_intro">Retrouvez votre suivi jour après jour.</string>
+
+    <string name="ui_statistics">Ma progression</string>
+
+    <string name="ui_statistics_intro">Une vue claire sur vos habitudes.</string>
+
+    <string name="ui_profile">Mon profil</string>
+
+    <string name="ui_profile_intro">Vos informations et vos préférences.</string>
+
+    <string name="ui_explore">Tout votre suivi</string>
+
+    <string name="ui_today">Aujourd’hui</string>
+
+    <string name="ui_choose_date">Choisir une date</string>
+
+    <string name="ui_add_measure">Ajouter une mesure</string>
+
+    <string name="ui_quick_water">+ 250 mL</string>
+
+    <string name="ui_measure_value">Quantité ou durée</string>
+
+    <string name="ui_measure_note">Note facultative</string>
+
+    <string name="ui_note_hint">Un détail à retenir</string>
+
+    <string name="ui_number_hint">Saisissez une valeur</string>
+
+    <string name="ui_bedtime">Heure du coucher</string>
+
+    <string name="ui_wake_time">Heure du réveil</string>
+
+    <string name="ui_activity_type">Type d’activité</string>
+
+    <string name="ui_walk">Marche</string>
+
+    <string name="ui_running">Course</string>
+
+    <string name="ui_cycling">Vélo</string>
+
+    <string name="ui_other_activity">Autre activité</string>
+
+    <string name="ui_add_medication">Ajouter un médicament</string>
+
+    <string name="ui_edit_medication">Modifier le médicament</string>
+
+    <string name="ui_medication_name">Nom du médicament</string>
+
+    <string name="ui_medication_hint">Nom du traitement</string>
+
+    <string name="ui_dosage">Indication de prise</string>
+
+    <string name="ui_dosage_hint">Selon votre ordonnance</string>
+
+    <string name="ui_time">Horaire</string>
+
+    <string name="ui_reminder_enabled">Rappel activé</string>
+
+    <string name="ui_taken">Prise effectuée</string>
+
+    <string name="ui_add_reminder">Ajouter un rappel</string>
+
+    <string name="ui_edit_reminder">Modifier le rappel</string>
+
+    <string name="ui_reminder_name">Intitulé du rappel</string>
+
+    <string name="ui_reminder_hint">Ex. : Faire une pause</string>
+
+    <string name="ui_link_type">Associer le rappel à</string>
+
+    <string name="ui_link_general">Rappel personnel</string>
+
+    <string name="ui_link_habit">Une habitude</string>
+
+    <string name="ui_link_medication">Un médicament</string>
+
+    <string name="ui_active">Actif</string>
+
+    <string name="ui_empty">Aucun élément pour cette sélection.</string>
+
+    <string name="ui_empty_medications">Ajoutez un médicament pour organiser vos horaires.</string>
+
+    <string name="ui_empty_reminders">Ajoutez un rappel pour organiser votre journée.</string>
+
+    <string name="ui_saved">Modifications enregistrées.</string>
+
+    <string name="ui_invalid_value">Saisissez une valeur positive valide.</string>
+
+    <string name="ui_required">Ce champ est obligatoire.</string>
+
+    <string name="ui_entries">Entrées de la journée</string>
+
+    <string name="ui_goal">Objectif quotidien</string>
+
+    <string name="ui_goal_water">Objectif d’hydratation en mL</string>
+
+    <string name="ui_goal_sleep">Objectif de sommeil en heures</string>
+
+    <string name="ui_goal_activity">Objectif d’activité en minutes</string>
+
+    <string name="ui_preferences">Préférences</string>
+
+    <string name="ui_notifications">Notifications</string>
+
+    <string name="ui_vibration">Vibration</string>
+
+    <string name="ui_account">Informations personnelles</string>
+
+    <string name="ui_email">Courriel</string>
+
+    <string name="ui_goals">Mes objectifs</string>
+
+    <string name="ui_version">HealthReminder · Version 1.0</string>
+
+    <string name="ui_week">7 derniers jours</string>
+
+    <string name="ui_month">30 derniers jours</string>
+
+    <string name="ui_period">Période</string>
+
+    <string name="ui_metric">Indicateur</string>
+
+    <string name="ui_avg_water">Hydratation moyenne</string>
+
+    <string name="ui_avg_sleep">Sommeil moyen</string>
+
+    <string name="ui_total_activity">Activité cumulée</string>
+
+    <string name="ui_habit_rate">Habitudes réalisées aujourd’hui</string>
+
+    <string name="ui_chart_description">Progression quotidienne sur la période sélectionnée.</string>
+
+    <string name="ui_chart_empty">Aucune mesure sur cette période.</string>
+
+    <string name="ui_delete_title">Supprimer cet élément</string>
+
+    <string name="ui_water_form">Ajouter de l’eau</string>
+
+    <string name="ui_sleep_form">Enregistrer mon sommeil</string>
+
+    <string name="ui_activity_form">Enregistrer une activité</string>
+
+    <string name="ui_water_unit">mL</string>
+
+    <string name="ui_sleep_unit">h</string>
+
+    <string name="ui_activity_unit">min</string>
+
+    <string name="ui_medication_example">Traitement personnel</string>
+
+    <string name="ui_prescription_example">Selon ordonnance</string>
+
+    <string name="ui_reminder_water_example">Boire de l’eau</string>
+
+    <string name="ui_reminder_walk_example">Prendre le temps de marcher</string>
+
+    <string name="ui_measure_format">%1$s %2$s</string>
+
+    <string name="ui_goal_format">%1$s / %2$s %3$s</string>
+
+    <string name="ui_medication_format">%1$s · %2$s</string>
+
+    <string name="ui_reminder_format">%1$s · %2$s · %3$s</string>
+
+    <string name="ui_date_format">EEEE d MMMM yyyy</string>
+
+    <string name="ui_total_format">%1$d élément(s)</string>
+
+    <string name="ui_sleep_note">%1$s → %2$s</string>
+
+    <string name="ui_profile_name_hint">Votre nom complet</string>
+
+    <string name="ui_history_all">Tous les suivis</string>
+
+    <string name="ui_habits_filter">Habitudes</string>
+
+    <string name="ui_notification_note">Les préférences s’appliquent à cette interface.</string>
+
+    <string name="ui_empty_habits_history">Aucune habitude renseignée pour cette date.</string>
+
+    <string name="ui_reminder_action">Rappel</string>
+
+    <string name="ui_filter">Afficher</string>
+
+    <string name="ui_value_ml">Quantité en mL</string>
+
+    <string name="ui_value_minutes">Durée en minutes</string>
+
+    <string name="ui_daily_progress">Progression de la journée</string>
+
+    <string name="ui_no_reminders">Aucun rappel actif.</string>
+
+    <string name="ui_daily_date">Date du suivi</string>
+
+    <string name="ui_profile_saved">Votre profil a été mis à jour.</string>
+
+    <string name="ui_same_times">Choisissez des heures différentes.</string>
+
+    <string name="ui_hours_range">La durée doit être comprise entre 0 et 24 heures.</string>
+
+    <string name="ui_open_reminder">Configurer un rappel</string>
+
+    <string name="ui_statistics_habits">Les valeurs du graphique proviennent des mesures affichées dans le suivi.</string>
+
+    <string name="ui_sleep_goal_range">L’objectif de sommeil doit être compris entre 1 et 24 heures.</string>
+    <string name="ui_not_done">À réaliser</string>
+    <string name="ui_chart_title_format">%1$s en %2$s</string>
+    <string name="ui_recorded_days">%1$d jour(s) renseigné(s) sur %2$d</string>
+</resources>

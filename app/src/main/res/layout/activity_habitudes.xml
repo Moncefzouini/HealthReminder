@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="@dimen/screen_padding"
+        android:orientation="vertical"
+        android:focusableInTouchMode="true">
+
+        <Button
+            android:id="@+id/home_button"
+            style="@style/Health.TextButton"
+            android:text="@string/back" />
+
+        <TextView
+            style="@style/Health.Title"
+            android:text="@string/habits_title" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/habits_intro"
+            android:layout_marginTop="8dp" />
+
+        <Button
+            android:id="@+id/add_button"
+            style="@style/Health.PrimaryButton"
+            android:text="@string/add_habit"
+            android:layout_marginTop="24dp" />
+
+        <TextView
+            android:id="@+id/habits_count"
+            style="@style/Health.Body"
+            android:layout_marginTop="16dp" />
+
+        <LinearLayout
+            android:id="@+id/habits_list"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+
+        <LinearLayout
+            android:id="@+id/empty_state"
+            style="@style/Health.Card"
+            android:visibility="gone">
+
+            <TextView
+                style="@style/Health.Title"
+                android:text="@string/empty_title"
+                android:textSize="22sp" />
+
+            <TextView
+                style="@style/Health.Body"
+                android:text="@string/empty_description"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

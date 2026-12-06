@@ -1,0 +1,11 @@
+<resources>
+    <color name="health_green">#176B50</color>
+    <color name="health_green_dark">#10513C</color>
+    <color name="health_background">#F4F8F5</color>
+    <color name="health_surface">#FFFFFF</color>
+    <color name="health_text">#172F27</color>
+    <color name="health_secondary">#52675E</color>
+    <color name="health_border">#CAD8CF</color>
+    <color name="health_soft_green">#E2EFE6</color>
+    <color name="health_error">#B3261E</color>
+</resources>

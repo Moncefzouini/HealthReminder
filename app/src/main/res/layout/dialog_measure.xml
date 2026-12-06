@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <LinearLayout
+            android:id="@+id/measure_amount_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_measure_value"
+                android:labelFor="@id/measure_amount"
+                android:layout_marginTop="16dp" />
+
+            <EditText
+                android:id="@+id/measure_amount"
+                style="@style/Health.Input"
+                android:hint="@string/ui_number_hint"
+                android:inputType="numberDecimal" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/measure_activity_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_activity_type"
+                android:labelFor="@id/measure_activity"
+                android:layout_marginTop="16dp" />
+
+            <Spinner
+                android:id="@+id/measure_activity"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:spinnerMode="dropdown" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/measure_sleep_group"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_bedtime" />
+
+            <Button
+                android:id="@+id/measure_bed"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_bedtime"
+                android:layout_marginTop="12dp" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_wake_time" />
+
+            <Button
+                android:id="@+id/measure_wake"
+                style="@style/Health.TextButton"
+                android:text="@string/ui_wake_time"
+                android:layout_marginTop="12dp" />
+        </LinearLayout>
+
+        <TextView
+            style="@style/Health.Label"
+            android:text="@string/ui_measure_note"
+            android:labelFor="@id/measure_note"
+            android:layout_marginTop="16dp" />
+
+        <EditText
+            android:id="@+id/measure_note"
+            style="@style/Health.Input"
+            android:hint="@string/ui_note_hint"
+            android:inputType="textCapSentences"
+            android:maxLength="120" />
+    </LinearLayout>
+</ScrollView>

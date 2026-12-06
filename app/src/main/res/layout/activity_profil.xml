@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/screen_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/screen_padding"
+        android:focusableInTouchMode="true">
+
+        <Button
+            android:id="@+id/ui_back"
+            style="@style/Health.TextButton"
+            android:text="@string/back"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            style="@style/Health.Title"
+            android:text="@string/ui_profile" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/ui_profile_intro"
+            android:layout_marginTop="8dp" />
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_account" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/full_name"
+                android:labelFor="@id/profile_name"
+                android:layout_marginTop="16dp" />
+
+            <EditText
+                android:id="@+id/profile_name"
+                style="@style/Health.Input"
+                android:hint="@string/ui_profile_name_hint"
+                android:inputType="textPersonName"
+                android:maxLength="80" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_email"
+                android:labelFor="@id/profile_email"
+                android:layout_marginTop="16dp" />
+
+            <EditText
+                android:id="@+id/profile_email"
+                style="@style/Health.Input"
+                android:hint="@string/email_hint"
+                android:inputType="textEmailAddress" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_goals" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_goal_water"
+                android:labelFor="@id/goal_water"
+                android:layout_marginTop="16dp" />
+
+            <EditText
+                android:id="@+id/goal_water"
+                style="@style/Health.Input"
+                android:hint="@string/ui_number_hint"
+                android:inputType="number" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_goal_sleep"
+                android:labelFor="@id/goal_sleep"
+                android:layout_marginTop="16dp" />
+
+            <EditText
+                android:id="@+id/goal_sleep"
+                style="@style/Health.Input"
+                android:hint="@string/ui_number_hint"
+                android:inputType="numberDecimal" />
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_goal_activity"
+                android:labelFor="@id/goal_activity"
+                android:layout_marginTop="16dp" />
+
+            <EditText
+                android:id="@+id/goal_activity"
+                style="@style/Health.Input"
+                android:hint="@string/ui_number_hint"
+                android:inputType="number" />
+        </LinearLayout>
+
+        <LinearLayout
+            style="@style/Health.Card">
+
+            <TextView
+                style="@style/Health.Label"
+                android:text="@string/ui_preferences" />
+
+            <Switch
+                android:id="@+id/profile_notifications"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
+                android:text="@string/ui_notifications"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:textColor="@color/health_text" />
+
+            <Switch
+                android:id="@+id/profile_vibration"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:minHeight="52dp"
+                android:text="@string/ui_vibration"
+                android:paddingTop="8dp"
+                android:paddingBottom="8dp"
+                android:textColor="@color/health_text" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/save_profile"
+            style="@style/Health.PrimaryButton"
+            android:text="@string/save"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/profile_logout"
+            style="@style/Health.TextButton"
+            android:text="@string/logout"
+            android:layout_marginTop="12dp" />
+
+        <TextView
+            style="@style/Health.Body"
+            android:text="@string/ui_version"
+            android:gravity="center"
+            android:textSize="13sp"
+            android:layout_marginTop="16dp" />
+    </LinearLayout>
+</ScrollView>

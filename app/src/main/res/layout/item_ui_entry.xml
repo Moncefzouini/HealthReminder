@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Health.Card">
+
+    <TextView
+        android:id="@+id/entry_title"
+        style="@style/Health.Title"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/entry_detail"
+        style="@style/Health.Body"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp" />
+
+    <Switch
+        android:id="@+id/entry_toggle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="52dp"
+        android:text="@string/ui_active"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp"
+        android:textColor="@color/health_text" />
+
+    <LinearLayout
+        android:id="@+id/entry_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/entry_edit"
+            style="@style/Health.TextButton"
+            android:text="@string/edit"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/entry_reminder"
+            style="@style/Health.TextButton"
+            android:text="@string/ui_open_reminder"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/entry_delete"
+            style="@style/Health.TextButton"
+            android:text="@string/delete"
+            android:layout_marginTop="12dp"
+            android:textColor="@color/health_error" />
+    </LinearLayout>
+</LinearLayout>

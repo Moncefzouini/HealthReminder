@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Health.Card">
+
+    <TextView
+        android:id="@+id/habit_title"
+        style="@style/Health.Title"
+        android:textSize="20sp" />
+
+    <TextView
+        android:id="@+id/habit_subtitle"
+        style="@style/Health.Body"
+        android:textSize="14sp"
+        android:layout_marginTop="6dp" />
+
+    <CheckBox
+        android:id="@+id/habit_check"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:minHeight="48dp"
+        android:text="@string/done"
+        android:textColor="@color/health_green" />
+
+    <LinearLayout
+        android:id="@+id/habit_actions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/edit_button"
+            style="@style/Health.TextButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/edit" />
+
+        <Button
+            android:id="@+id/delete_button"
+            style="@style/Health.TextButton"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:text="@string/delete"
+            android:textColor="@color/health_error" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/reminder_button"
+        style="@style/Health.TextButton"
+        android:text="@string/ui_reminder_action" />
+</LinearLayout>
